@@ -1,6 +1,6 @@
 Name:           perl-perlfaq
 Version:        5.20180605
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Frequently asked questions about Perl
 # Code examples are Public Domain
 License:        (GPL+ or Artistic) and Public Domain
@@ -48,6 +48,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 5.20180605-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Tue Jun 05 2018 Petr Pisar <ppisar@redhat.com> - 5.20180605-1
 - 5.20180605 bump
 
